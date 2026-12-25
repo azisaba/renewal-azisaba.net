@@ -20,7 +20,7 @@
     "@nuxtjs/i18n": "10.8.0",
     "@takumi-rs/core": "2.22.1",
     "@takumi-rs/wasm": "2.0.0-rc.16",
-    "@tanstack/vue-table": "^8.21.3",
+    "@tanstack/vue-table": "^9.0.0",
     "@twemoji/api": "^17.0.3",
     "@vueuse/core": "^14.4.0",
     "better-sqlite3": "^12.11.1",
